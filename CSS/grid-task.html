@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container {
+            width: 600px;
+            height: 600px;
+            background-color: rgba(245, 245, 220, 0.386);
+            display: grid;
+
+            grid-template-columns: repeat(3, 1fr);
+            gap: 5px;
+
+            grid-template-areas:
+                "header header header"
+                "sidebar content-1 content-1"
+                "sidebar content-2 content-3"
+                "footer footer footer";
+        }
+
+        .child {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .header {
+            background-color: rgba(238, 130, 238, 0.378);
+            grid-area: header;
+        }
+
+        .sidebar {
+            background-color: rgba(103, 36, 103, 0.914);
+            grid-area: sidebar;
+        }
+
+        .content1 {
+            background-color: rgba(0, 128, 0, 0.111);
+            grid-area: content-1;
+        }
+
+        .content2 {
+            background-color: rgba(255, 166, 0, 0.451);
+            grid-area: content-2;
+        }
+
+        .content3 {
+            background-color: rgba(255, 20, 145, 0.299);
+            grid-area: content-3;
+        }
+
+        .footer {
+            background-color: rgba(165, 42, 42, 0.115);
+            grid-area: footer;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="child header">Header</div>
+        <div class="child sidebar">Sidebar</div>
+        <div class="child content1">Content-1</div>
+        <div class="child content2">Content-2</div>
+        <div class="child content3">Content-3</div>
+        <div class="child footer">Footer</div>
+    </div>
+</body>
+</html>

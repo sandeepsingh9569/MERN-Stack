@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+       *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+       }
+       body{
+        display: flex;
+        justify-content: center;
+        padding: 20px;
+        background: #fff;
+        font-family: sans-serif;
+       }
+       .container{
+        width: 900px;
+        border: 2px solid #7a2e2e;
+        border-radius: 20px;
+        padding: 20;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-rows: repeat(3, 180px);
+        gap: 20px;
+       }
+       .box img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+       }
+       .img-1{
+        grid-row: span 2;
+
+       }
+       .img-2{
+        grid-column: span 2;
+       }
+    </style>
+</head>
+<body>
+    <div class="container">
+       <div class="box img-1"><img src="https://upload.wikimedia.org/wikipedia/commons/b/b6/Image_created_with_a_mobile_phone.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" alt=""></div>
+       <div class="box img-2"><img src="https://img.magnific.com/free-photo/smiling-young-woman-holding-retro-camera_329181-142.jpg?semt=ais_hybrid&w=740&q=80" alt=""></div>
+       <div class="box img-3"><img src="https://www.mcgill.ca/web-services/files/web-services/styles/hd/public/marco-xu-toupbco62lw-unsplash_cropped.jpg?itok=vnN8-uiS&timestamp=1708957693" alt=""></div>
+       <div class="box img-4"><img src="https://content.instructables.com/FIJ/OWWZ/LFL4LF51/FIJOWWZLFL4LF51.jpg" alt=""></div>
+       <div class="box img-5"><img src="https://static.vecteezy.com/system/resources/thumbnails/058/496/955/small/young-girl-traditional-attire-holds-bouquet-of-tulips-during-nowruz-persian-new-year-spring-landscape-vertical-image-photo.jpg" alt=""></div>
+       <div class="box img-6"><img src="https://img.magnific.com/free-photo/elegant-little-girl-spring-park_1157-22163.jpg?semt=ais_hybrid&w=740&q=80" alt=""></div>
+       <div class="box img-7"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSw35usoCZdyrxzsSb8ZLE08OmzfBKWkMFwQTVU5JJuuA&s=10" alt=""></div>
+    </div>
+</body>
+</html>

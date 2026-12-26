@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+         body{
+            background-color: #141428;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+         }
+         .container {
+            width: 100%;
+            max-width: 900px;
+            background: #141428;
+            padding: 15px;
+            display: grid;
+            gap: 12px;
+            grid-template-columns: 200px ifr 1fr;
+            grid-template-rows: 70px 180px 160px 70px;
+            grid-template-areas: "header header header"
+            "sidebar content1 content1"
+            "sidebar content2 content3"
+            "footer footer footer";
+         }
+         .box {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            font-weight: bold;
+            font-size: 16px;
+         }
+         .header{
+            grid-area: header;
+            background: #1e1ec4;
+            background: linear-gradient(90deg, #1e1ec4, #2a4ad8);
+         }
+         .sidebar{
+            grid-area: sidebar;
+            background: #7ad6d6;
+            background: linear-gradient(180deg, #7ad6d6, #3aa5b0);
+         }
+         .content1{
+            grid-area: content1;
+            background: #1e1ec4;
+            background: linear-gradient(90deg, #1e1ec4, #3a9ad9);
+         }
+         .content2{
+            grid-area: content2;
+            background: #2a4ad8;
+            background: linear-gradient(90deg, #2a4ad8, #3a9ad9);
+         }
+         .content3{
+            grid-area: content3;
+            background: #2a4ad8;
+            background: linear-gradient(90deg, #2a4ad8, #3a9ad9);
+         }
+         .footer{
+            grid-area: footer;
+            background: #1e1ec4;
+            background: linear-gradient(90deg, #3a5ad8, #6a8ad9);
+         }
+
+         /* Mobile ke liye */
+         @media (max-width: 600px) {
+            .container {
+                grid-template-columns: ifr;
+                grid-template-rows: auto;
+                grid-template-areas: "header"
+                "sidebar"
+                "content1"
+                "content2"
+                "content3"
+                "footer";
+            }
+            .box{
+                min-height: 100px;
+
+            }
+            .sidebar {
+                min-height: 150px;
+            }
+         }
+    </style>
+</head>
+<body>
+    <div class="container">
+       <div class="box header">header</div>
+       <div class="box sidebar">sidebar </div>
+       <div class="box content1">content1</div>
+       <div class="box content2">content2</div>
+       <div class="box content3">content3</div>
+       <div class="box footer">footer</div>
+    </div>
+</body>
+</html>
